@@ -62,27 +62,28 @@ Outros créditos          794,25                  8,67                   1,09%
 
 🏗️ Arquitetura do Pipeline
 
-├── scrdata_202610.csv                    # Base bruta do SCR (314.770 linhas)
+scrdata_202610.csv                      # Base bruta do SCR (314.770 linhas)
 
-├── passo1_exploracao.py                  # Leitura, tipagem numérica e visão por modalidade
+passo1_exploracao.py                    # Leitura, tipagem numérica e visão por modalidade
 
-├── passo2_segmentacao.py                 # Segmentação por perfil (PF/PJ) e concentração por UF
+passo2_segmentacao.py                   # Segmentação por perfil (PF/PJ) e concentração por UF
 
-├── passo3_cruzamentos_e_exportacao.py    # Cruzamento Cliente x Modalidade e termômetro de atraso
+passo3_cruzamentos_e_exportacao.py      # Cruzamento Cliente x Modalidade e termômetro de atraso
 
-├── passo4_visualizacoes.py               # Geração automática dos gráficos analíticos (.png)
+passo4_visualizacoes.py                 # Geração automática dos gráficos analíticos (.png)
 
-├── passo5_resumo_executivo.py            # Consolidação de KPIs gerais e indicadores executivos
+passo5_resumo_executivo.py              # Consolidação de KPIs gerais e indicadores executivos
 
-├── passo6_sql_sqlite.py                  # Carga em banco relacional (SQLite) e consultas SQL
+passo6_sql_sqlite.py                    # Carga em banco relacional (SQLite) e consultas SQL
 
-├── scr_risco.db                          # Banco de dados SQLite gerado pelo pipeline
-
-└── resultados/                           # CSVs tratados e gráficos exportados
+scr_risco.db                            # Banco de dados SQLite gerado pelo pipeline
+  
+resultados/                             # CSVs tratados e gráficos exportados
 
 
 
 🛠️ Tecnologias Utilizadas
+
 Python 3: pandas, matplotlib, pathlib, sqlite3
 
 SQL: SQLite (persistência local e consultas analíticas com CASE WHEN e agregações) e Oracle SQL
