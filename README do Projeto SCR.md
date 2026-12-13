@@ -84,8 +84,11 @@ Outros créditos          794,25                  8,67                   1,09%
 
 🛠️ Tecnologias Utilizadas
 Python 3: pandas, matplotlib, pathlib, sqlite3
+
 SQL: SQLite (persistência local e consultas analíticas com CASE WHEN e agregações) e Oracle SQL
+
 Visualização / BI: Gráficos estáticos em Matplotlib e bases estruturadas para Power BI
+
 
 🚀 Como Executar o Projeto
 
