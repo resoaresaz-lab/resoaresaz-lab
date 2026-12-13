@@ -38,9 +38,9 @@ Ativo Problemático Total: R$ 667,75 bilhões
 1. Perfil de Risco: Pessoa Física (PF) vs. Pessoa Jurídica Pessoa Jurídica (PJ)
 
 Perfil    
-PF   Carteira Ativa (R$ bi) 4.774,11  Participação (%) 61,54%  Taxa Inadimplência (%) 6,36%  Ativo Problemático (%) 9,72%  Atraso 15–90d (%) 1,30%  Atraso >90d (%)  3,49%
+PF   Carteira Ativa (R$ bi) 4.774,11 - Participação (%) 61,54% - Taxa Inadimplência (%) 6,36% - Ativo Problemático (%) 9,72% - Atraso 15–90d (%) 1,30% - Atraso >90d (%)  3,49%
 
-PJ   Carteira Ativa (R$ bi) 2.984,24  Participação (%) 38,46%  Taxa Inadimplência (%) 3,11%  Ativo Problemático (%) 6,82%  Atraso 15–90d (%) 0,61%   Atraso >90d (%)  3,49% 1,44%
+PJ   Carteira Ativa (R$ bi) 2.984,24 - Participação (%) 38,46% - Taxa Inadimplência (%) 3,11% - Ativo Problemático (%) 6,82% - Atraso 15–90d (%) 0,61% -  Atraso >90d (%)  3,49% 1,44%
 
 Insight: Embora a carteira de Pessoa Física represente 61,54% do volume total, sua taxa de inadimplência (6,36%)
 é mais que o dobro da observada em Pessoa Jurídica (3,11%), com maior pressão tanto no atraso recente (15–90 dias)
