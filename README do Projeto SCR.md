@@ -3,10 +3,12 @@ Projeto construído de forma iterativa com o apoio do **Gemini** na revisão de 
 explicação de conceitos técnicos (Python, SQLite/Oracle e métricas SCR) e resolução de dúvidas durante a implementação.
 
 📊 Análise de Risco de Crédito — Dados Públicos do SCR (Banco Central)
+
 Pipeline completo de Engenharia e Análise de Dados desenvolvido em Python e SQL (SQLite / Oracle) para processamento, 
 segmentação e avaliação de risco da carteira de crédito do Sistema de Informações de Créditos (SCR) do Banco Central do Brasil.
 
 🎯 Objetivo do Projeto
+
 Construir uma solução de ponta a ponta (end-to-end) capaz de ingerir mais de 314 mil 
 registros da base pública do SCR, tratar valores financeiros, calcular indicadores-chave de risco de crédito
 e disponibilizar os dados consolidados tanto em arquivos analíticos quanto em banco de dados relacional para consumo
@@ -94,22 +96,29 @@ Visualização / BI: Gráficos estáticos em Matplotlib e bases estruturadas par
 🚀 Como Executar o Projeto
 
 1. Clone o repositório:
+2. 
 git clone https://github.com/seu-usuario/projeto-risco-credito-scr.git
 cd projeto-risco-credito-scr
 
-2. Instale as dependências:
+3. Instale as dependências:
+4. 
 pip install pandas matplotlib
 
 
-3. Certifique-se de que o arquivo scrdata_202610.csv esteja na raiz do projeto (separador ;, codificação utf-8).
+5. Certifique-se de que o arquivo scrdata_202610.csv esteja na raiz do projeto (separador ;, codificação utf-8).
 
-4. Execute os scripts sequencialmente:python passo1_exploracao.py
+6. Execute os scripts sequencialmente:python passo1_exploracao.py
 
 python passo2_segmentacao.py
+
 python passo3_cruzamentos_e_exportacao.py
+
 python passo4_visualizacoes.py
+
 python passo5_resumo_executivo.py
+
 python passo6_sql_sqlite.py
+
 
 
 Todos os arquivos .csv consolidados e gráficos .png serão salvos automaticamente na pasta resultados/,
