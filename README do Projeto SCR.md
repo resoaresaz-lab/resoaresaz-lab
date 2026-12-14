@@ -49,17 +49,15 @@ quanto no longo prazo (>90 dias).
 2. Top 5 Modalidades por Carteira Ativa
 
 
-Modalidade               Carteira Ativa (R$ bi)  Inadimplência (R$ bi)  Taxa Inadimplência (%)
-Empréstimos              2.653,70                250,54                 9,44%
+Modalidade
 
-Financiamentos           1.559,40                21,71                  1,39%
-imobiliários
+Empréstimos  Carteira Ativa (R$ bi) 2.653,70 - Inadimplência (R$ bi) 250,54 - Taxa Inadimplência (%) 9,44%
 
-Financiamentos
-rurais                   849,49                  61,02                  7,18%
-(ex-agroindustriais)
+Financiamentos imobiliários  Carteira Ativa (R$ bi) 1.559,40 - Inadimplência (R$ bi) 21,71 - Taxa Inadimplência (%)            1,39%
 
-Outros créditos          794,25                  8,67                   1,09%
+Financiamentos rurais (ex-agroindustriais)  Carteira Ativa (R$ bi) 849,49 - Inadimplência (R$ bi) 61,02 - Taxa Inadimplência (%) 7,18%
+
+Outros créditos Carteira Ativa (R$ bi)794,25  - Inadimplência (R$ bi) 8,67 - Taxa Inadimplência (%) 1,09%
 
 3. Visualizações Geradas
 
