@@ -95,18 +95,17 @@ Visualização / BI: Gráficos estáticos em Matplotlib e bases estruturadas par
 🚀 Como Executar o Projeto
 
 1. Clone o repositório:
-2. 
+   
 git clone https://github.com/seu-usuario/projeto-risco-credito-scr.git
 cd projeto-risco-credito-scr
 
-3. Instale as dependências:
-4. 
+2. Instale as dependências:
+
 pip install pandas matplotlib
 
+3. Certifique-se de que o arquivo scrdata_202610.csv esteja na raiz do projeto (separador ;, codificação utf-8).
 
-5. Certifique-se de que o arquivo scrdata_202610.csv esteja na raiz do projeto (separador ;, codificação utf-8).
-
-6. Execute os scripts sequencialmente:python passo1_exploracao.py
+4. Execute os scripts sequencialmente:python passo1_exploracao.py
 
 python passo2_segmentacao.py
 
