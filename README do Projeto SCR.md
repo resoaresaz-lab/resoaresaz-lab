@@ -31,9 +31,10 @@ Termômetro de Atraso (Curto vs. Longo Prazo): Comparação entre valores vencid
 A partir do processamento de 314.770 registros, os indicadores consolidados da carteira apontam:
 
 Carteira Ativa Total: R$ 7.758,35 bilhões (~R$ 7,76 trilhões) 
+
 Carteira de Inadimplência Total: R$ 396,22 bilhões (5,11% da carteira ativa)
-Ativo Problemático Total: R$ 667,75 bilhões 
-(8,61% da carteira ativa)
+
+Ativo Problemático Total: R$ 667,75 bilhões (8,61% da carteira ativa)
 
 1. Perfil de Risco: Pessoa Física (PF) vs. Pessoa Jurídica Pessoa Jurídica (PJ)
 
