@@ -106,7 +106,9 @@ pip install pandas matplotlib
 
 3. Certifique-se de que o arquivo scrdata_202610.csv esteja na raiz do projeto (separador ;, codificação utf-8).
 
-4. Execute os scripts sequencialmente:python passo1_exploracao.py
+4. Execute os scripts sequencialmente:
+  
+python passo1_exploracao.py
 
 python passo2_segmentacao.py
 
